@@ -1,0 +1,2 @@
+# KMMBridgeCocoaPodspec
+KMMBridge Cocoa Podspec
